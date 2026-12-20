@@ -4,7 +4,7 @@ Author: Hitesh Agrawal
 This repository automatically tracks the top 5 gaining, top 5 losing, and top 5 highest volume cryptocurrencies in the last 24 hours using the CoinGecko API, Python, Matplotlib, and GitHub Actions updates the below content everyday at midnight.
 
 <!-- START_DYNAMIC_CONTENT -->
-Last updated: 2026-12-19 03:24 UTC
+Last updated: 2026-12-20 03:03 UTC
 
 ![Crypto Movers Plot](crypto_movers_plot.png)
 
@@ -12,33 +12,33 @@ Last updated: 2026-12-19 03:24 UTC
 
 | Rank | Coin | Price Change (24h %) | Volume (USD) | Current Price (USD) |
 | :--: | :--: | :------------------: | :----------: | :-----------------: |
-| 1 | fluid | 17.84% | $4,441,453 | $1.2500 |
-| 2 | virtual | 17.17% | $34,969,109 | $0.3163 |
-| 3 | icnt | 16.60% | $23,381,926 | $0.5273 |
-| 4 | mon | 15.50% | $39,413,894 | $0.0093 |
-| 5 | pons | 12.03% | $26,133,093 | $0.1540 |
+| 1 | gno | 19.75% | $9,036,784 | $81.7500 |
+| 2 | useless | 14.47% | $13,020,465 | $0.1135 |
+| 3 | vet | 11.51% | $14,194,312 | $0.0046 |
+| 4 | morpho | 9.58% | $29,650,826 | $1.7200 |
+| 5 | aero | 7.99% | $37,529,333 | $0.4156 |
 
 
 **👇 Top 5 Losers (24h)**
 
 | Rank | Coin | Price Change (24h %) | Volume (USD) | Current Price (USD) |
 | :--: | :--: | :------------------: | :----------: | :-----------------: |
-| 1 | o | -39.42% | $120,046,849 | $0.6950 |
-| 2 | dcr | -8.03% | $4,984,854 | $7.8200 |
-| 3 | hash | -7.70% | $6,000 | $0.0060 |
-| 4 | br | -6.32% | $2,971,434 | $0.3490 |
-| 5 | dgai | -4.96% | $19,543,781 | $0.7794 |
+| 1 | o | -17.92% | $134,652,082 | $0.5847 |
+| 2 | pieverse | -13.33% | $18,397,807 | $3.5300 |
+| 3 | btw | -13.24% | $9,215,845 | $3.2200 |
+| 4 | fluid | -8.30% | $1,179,594 | $1.1500 |
+| 5 | mon | -8.11% | $17,570,909 | $0.0085 |
 
 
 **💎 Top 5 by Trade Volume (24h)**
 
 | Rank | Coin | Price Change (24h %) | Volume (USD) | Current Price (USD) |
 | :--: | :--: | :------------------: | :----------: | :-----------------: |
-| 1 | usdt | 0.06% | $47,405,888,321 | $0.9992 |
-| 2 | btc | 4.98% | $29,040,122,854 | $46,759.0000 |
-| 3 | usdc | 0.02% | $13,875,542,568 | $0.9996 |
-| 4 | eth | 9.23% | $12,017,646,435 | $1,554.5100 |
-| 5 | sol | 7.11% | $3,301,109,696 | $59.3700 |
+| 1 | usdt | 0.01% | $27,165,442,848 | $0.9994 |
+| 2 | btc | -0.19% | $16,314,401,718 | $46,582.0000 |
+| 3 | eth | -0.46% | $6,761,954,002 | $1,547.7900 |
+| 4 | usdc | 0.00% | $6,377,018,286 | $0.9997 |
+| 5 | sol | 0.26% | $1,969,034,246 | $59.4100 |
 
 
 <!-- END_DYNAMIC_CONTENT -->
